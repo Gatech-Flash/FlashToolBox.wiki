@@ -1,8 +1,9 @@
 ## ISYE server
 
-Step1. ssh xxx@castle.isye.gatech.edu
-Step2. ssh wren
-Step3. 
+- Step1. ssh xxx@castle.isye.gatech.edu
+- Step2. ssh wren
+- Step3. 
+
 | server | resource |
 |--------|----------|
 |ssh tesla3 | 2*1080Ti + 4*2080Ti + 2* Titan |
