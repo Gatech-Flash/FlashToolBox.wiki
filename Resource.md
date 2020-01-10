@@ -7,7 +7,7 @@
 | server | resource |
 |--------|----------|
 |ssh tesla3 | 2* 1080Ti + 4* 2080Ti + 2* Titan |
-|ssh isye-hpc0006 | 5* V100 |
+|ssh isye-hpc0006 (Pascal's) | 5* V100 |
 |ssh isye-hpc0007 | P4 |
 |ssh isye-hpc0017 | P4 |
 
