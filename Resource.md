@@ -10,4 +10,5 @@
 |ssh isye-hpc0006 (Pascal's) | 5* V100 |
 |ssh isye-hpc0007 | P4 |
 |ssh isye-hpc0017 | P4 |
+|ssh isye-tp100a  | P100 |
 
