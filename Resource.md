@@ -11,4 +11,6 @@
 |ssh isye-hpc0007 | P4 |
 |ssh isye-hpc0017 | P4 |
 |ssh isye-tp100a  | P100 |
+|ssh isye-gpu0001| 2080Ti |
+
 
